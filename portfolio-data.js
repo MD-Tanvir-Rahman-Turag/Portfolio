@@ -8,7 +8,7 @@ const portfolioData = {
   profile: {
     name: "MD. Tanvir Rahman Turag",
     title: "IPE ndergraduate | Competitive Programmer | Aspiring Researcher",
-    intro: "Computer Science and Engineering student at KUET with strong interest in algorithms, machine learning, distributed systems, and privacy-preserving AI.",
+    intro: "Industrial and Production Engineering student at KUET with strong interest in algorithms, machine learning, distributed systems, and privacy-preserving AI.",
     email: "tamim2007009@stud.kuet.ac.bd",
     phone: "01750604781",
     location: "Khulna, Bangladesh",

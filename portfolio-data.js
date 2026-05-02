@@ -6,8 +6,8 @@
 
 const portfolioData = {
   profile: {
-    name: "MD Rauful Islam Tamim",
-    title: "CSE Undergraduate | Competitive Programmer | Aspiring Researcher",
+    name: "MD. Tanvir Rahman Turag",
+    title: "IPE ndergraduate | Competitive Programmer | Aspiring Researcher",
     intro: "Computer Science and Engineering student at KUET with strong interest in algorithms, machine learning, distributed systems, and privacy-preserving AI.",
     email: "tamim2007009@stud.kuet.ac.bd",
     phone: "01750604781",

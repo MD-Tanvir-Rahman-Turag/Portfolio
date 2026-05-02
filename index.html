@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MD Rauful Islam Tamim | Computer Science Student & Competitive Programmer</title>
+     <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="mediaqueries.css">
+</head>
+<body>
+  
+  <!-- Desktop Navigation -->
+    <nav id="desktop-nav">
+       <div class="logo">Tamim</div>
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#leadership">Leadership</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+<!-- Mobile Hamburger Navigation -->
+<nav id="hamburger-nav">
+  <div class="logo">Tamim</div>
+  <div class="hamburger-menu">
+    <div class="hamburger-icon" onclick="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <div class="menu-links">
+      <li><a href="#about" onclick="toggleMenu()">About</a></li>
+      <li><a href="#education" onclick="toggleMenu()">Education</a></li>
+      <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+      <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+      <li><a href="#research" onclick="toggleMenu()">Research</a></li>
+      <li><a href="#achievements" onclick="toggleMenu()">Achievements</a></li>
+      <li><a href="#leadership" onclick="toggleMenu()">Leadership</a></li>
+      <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Profile Section -->
+<section id="profile">
+  <div class="section__pic-container">
+    <img src="./assets/Me.png" alt="MD Rauful Islam Tamim profile picture" />
+  </div>
+  <div class="section__text">
+    <p class="section__text__p1">Hello, I'm</p>
+    <h1 class="title">MD Rauful Islam Tamim</h1>
+    <p class="section__text__p2">CSE Undergraduate | Competitive Programmer | Aspiring Researcher</p>
+    <p class="hero-intro">Computer Science and Engineering student at KUET with strong interest in algorithms, machine learning, distributed systems, and privacy-preserving AI.</p>
+    <div class="btn-container">
+      <button class="btn btn-color-2" onclick="window.open('./assets/resume-example.pdf')">
+        Download CV
+      </button>
+      <button class="btn btn-color-1" onclick="location.href='./#contact'">
+        Contact Me
+      </button>
+    </div>
+    <div id="socials-container">
+      <img src="./assets/github.png" alt="My Github profile" class="icon" title="GitHub" onclick="location.href='https://github.com/'" />
+      <img src="./assets/linkedin.png" alt="My LinkedIn profile" class="icon" title="LinkedIn" onclick="location.href='https://www.linkedin.com/'" />
+      <a href="https://codeforces.com/" class="icon" title="Codeforces" style="text-decoration: none; font-weight: bold; font-size: 1.5rem; display: flex; align-items: center; justify-content: center;">CF</a>
+    </div>
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about">
+  <p class="section__text__p1">Get To Know More</p>
+  <h1 class="title">About Me</h1>
+  <div class="section-container">
+    <div class="about-details-container">
+      <div class="about-containers">
+        <div class="details-container">
+          <img src="./assets/education.png" alt="Education icon" class="icon" />
+          <h3>Education</h3>
+          <p>B.Sc. CSE, KUET</p>
+        </div>
+        <div class="details-container">
+          <img src="./assets/experience.png" alt="Skills icon" class="icon" />
+          <h3>Academic CGPA</h3>
+          <p>3.71 / 4.0</p>
+        </div>
+      </div>
+      <div class="text-container">
+        <p>
+          I'm a dedicated Computer Science and Engineering student at Khulna University of Engineering & Technology (KUET) with a strong passion for algorithms, competitive programming, and research. With a consistent GPA of 3.71 and recognition through scholarships and dean's awards, I combine academic excellence with practical problem-solving skills. I have hands-on experience developing full-stack applications, mobile apps, and machine learning projects using modern frameworks and tools. My interests extend to federated learning, distributed systems, and privacy-preserving AI, which I aim to explore further in my career.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Education Section - Data driven -->
+<section id="education"></section>
+
+<!-- Skills Section - Data driven -->
+<section id="skills"></section>
+
+<!-- Projects Section - Data driven -->
+<section id="projects"></section>
+
+<!-- Research Interests Section - Data driven -->
+<section id="research"></section>
+
+<!-- Achievements Section - Data driven -->
+<section id="achievements"></section>
+
+<!-- Leadership Section - Data driven -->
+<section id="leadership"></section>
+
+<!-- Contact Section -->
+<section id="contact">
+  <p class="section__text__p1">Get in Touch</p>
+  <h1 class="title">Contact Me</h1>
+  <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+      <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
+      <h3>Email</h3>
+      <p id="email-display" style="cursor: pointer; user-select: none;" title="Click to copy">tamim2007009@stud.kuet.ac.bd</p>
+      <small id="copy-feedback" style="color: #0066cc; display: none; font-weight: 500;">Copied!</small>
+    </div>
+    <div class="contact-info-container">
+      <img src="./assets/linkedin.png" alt="LinkedIn icon" class="icon contact-icon" />
+      <h3>LinkedIn</h3>
+      <p><a href="https://www.linkedin.com/" target="_blank">LinkedIn</a></p>
+    </div>
+  </div>
+  <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+      <h3>Location</h3>
+      <p>Khulna, Bangladesh</p>
+    </div>
+    <div class="contact-info-container">
+      <h3>Phone</h3>
+      <p><a href="tel:01750604781">01750604781</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <nav>
+    <div class="nav-links-container">
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <p>Copyright &#169; 2026 MD Rauful Islam Tamim. All Rights Reserved.</p>
+</footer>
+
+<!-- Load Portfolio Data and Rendering Engine -->
+<script src="portfolio-data.js"></script>
+<script src="portfolio-render.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
